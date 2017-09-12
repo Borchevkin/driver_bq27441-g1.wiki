@@ -41,5 +41,5 @@ Typically, the `bq27441_g1` variable must be in the global scope for convenience
 
 List of functions is in the header ***bq27441-g1.h*** in the prototypes section.
 
-For example function `BQ27441_G1_GetTemperature(&bq27441_g1);` allows to read temperature (obviously)
+For example function `BQ27441_G1_GetTemperature(&bq27441_g1)` allows to read temperature (obviously)
 * `&bq27441_g1` - address of an initialized variable of type `bq27441_g1`
