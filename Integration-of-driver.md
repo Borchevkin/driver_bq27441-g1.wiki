@@ -42,27 +42,27 @@ Typically, the `bq27441_g1` variable must be in the global scope for convenience
 ### 4.1. BQ27441-G1 - implementation of getting temperature
 To read value of the temperature in Celsius  use the function `BQ27441_G1_GetTemperature(&bq27441_g1);` where:
 
-* `&bq27441_g1` - address of an initialized variable of type `bq27441_g1`
+* `&bq27441_g1` - address of an initialized variable of type `bq27441_g1_t`
 
 ### 4.2. BQ27441-G1 - implementation of getting flags
 To get contents of the fuel gauging status register, depicting the current operating status, use the function `BQ27441_G1_GetFlags(&bq27441_g1);` where:
 
-* `&bq27441_g1` - address of an initialized variable of type `bq27441_g1`
+* `&bq27441_g1` - address of an initialized variable of type `bq27441_g1_t`
 
 ### 4.3. BQ27441-G1 - implementation of getting average current
 To get value that is the average current flow through the sense resistor (in NORMAL mode, it is updated once per second a use the function `BQ27441_G1_GetAverageCurrent(&bq27441_g1);` where:
 
-* `&bq27441_g1` - address of an initialized variable of type `bq27441_g1`
+* `&bq27441_g1` - address of an initialized variable of type `bq27441_g1_t`
 
 ### 4.4. BQ27441-G1 - implementation of getting state of charge
 To get value of the predicted remaining battery capacity expressed as a percentage use the function `BQ27441_G1_GetStateOfCharge(&bq27441_g1);` where:
 
-* `&bq27441_g1` - address of an initialized variable of type `bq27441_g1`
+* `&bq27441_g1` - address of an initialized variable of type `bq27441_g1_t`
 
 ### 4.5. BQ27441-G1 - implementation of getting status information
 To get value of status word which contains status bits that are set or cleared use the function `BQ27441_G1_GetControlStatus(&bq27441_g1);` where:
 
-* `&bq27441_g1` - address of an initialized variable of type `bq27441_g1`
+* `&bq27441_g1` - address of an initialized variable of type `bq27441_g1_t`
 
 
 ***Full list of functions is in the header ***bq27441-g1.h*** in the prototypes section.***
